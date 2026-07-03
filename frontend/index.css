@@ -1,3 +1,14 @@
 h1{
     color: red;
 }
+#home-intro{
+    text-align: center;
+
+    border: 3px dotted  black;
+}
+#home-intro :hover{
+    background-color: aqua;
+}
+#p1{
+    color: blue;
+}
